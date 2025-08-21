@@ -1,0 +1,21 @@
+Test Case ID,Test Case Name,Category,Priority,User ID,Segment,Restaurant ID,Cart Value,Offer Type,Offer Value,Expected Final Cart Value
+TC001,FLATX Offer for P1 Segment,Positive,High,1,p1,1,200,FLATX,10,190
+TC002,Percentage Offer for P2 Segment,Positive,High,2,p2,2,200,FLAT10%,10,180
+TC003,Multiple Segment Offer,Positive,High,1,p1,3,100,FLATX,15,85
+TC004,High Percentage Offer,Positive,Medium,3,p3,4,400,FLAT25%,25,300
+TC005,No Offer for User Segment,Negative,High,2,p2,5,200,FLATX,20,200
+TC006,No Offer for Restaurant,Negative,High,1,p1,7,200,FLATX,30,200
+TC007,Zero Cart Value,Edge Case,Medium,1,p1,7,0,FLATX,10,-10
+TC008,FLATX Greater Than Cart Value,Edge Case,High,1,p1,8,50,FLATX,100,-50
+TC009,100% Discount Offer,Edge Case,Medium,2,p2,9,250,FLAT100%,100,0
+TC010,Large Cart Value,Boundary,Low,3,p3,10,10000,FLAT5%,5,9500
+TC011,Minimum Cart Value,Boundary,Medium,1,p1,11,1,FLAT1%,1,0
+TC012,Multiple Offers Same Restaurant,Data Validation,Medium,1,p1,12,100,FLATX,10,90
+TC013,Add Offer API Validation,API,High,N/A,N/A,1,N/A,FLATX,10,N/A
+TC014,Invalid User Segment Call,Error Handling,Medium,999,Error,14,200,FLATX,10,200
+TC015,Decimal Cart Value,Boundary,Low,1,p1,15,99.99,FLAT10%,10,89.99
+TC016,Large Offer Value,Edge Case,Medium,1,p1,16,100,FLATX,999999,-999899
+TC017,Zero Offer Value,Edge Case,Low,1,p1,17,100,FLATX,0,100
+TC018,Negative Cart Value,Invalid Input,Low,1,p1,18,-50,FLATX,10,-60
+TC019,Empty Segment List,Invalid Input,Medium,1,p1,19,100,FLATX,10,100
+TC020,Non-existent Restaurant,Negative,Medium,1,p1,9999,200,N/A,N/A,200 
